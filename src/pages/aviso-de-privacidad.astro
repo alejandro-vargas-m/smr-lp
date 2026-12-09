@@ -5,9 +5,9 @@ import Footer from '../components/Footer.astro';
 import { ADDRESS, BUSINESS_NAME, EMAIL } from '../consts';
 
 // Borrador con estructura base de la LFPDPPP. Cambiar a false cuando el cliente valide el texto
-// (o lo sustituya por el suyo) y llenar los campos marcados con <mark>.
+// (o lo sustituya por el suyo).
 const DRAFT = true;
-const LAST_UPDATED = '4 de noviembre de 2026';
+const LAST_UPDATED = '9 de diciembre de 2026';
 ---
 
 <Layout
@@ -22,7 +22,7 @@ const LAST_UPDATED = '4 de noviembre de 2026';
 			{
 				DRAFT && (
 					<p class="draft-notice" role="note">
-						<strong>Borrador:</strong> texto base pendiente de validación por el cliente o su área legal. Los campos resaltados deben completarse antes de publicar.
+						<strong>Borrador:</strong> texto pendiente de validación por el cliente o su área legal antes de publicar.
 					</p>
 				)
 			}
@@ -66,7 +66,7 @@ const LAST_UPDATED = '4 de noviembre de 2026';
 
 			<h2>5. Transferencias de datos</h2>
 			<p>
-				No vendemos ni compartimos tus datos personales con terceros. Solo los tratan los proveedores de tecnología que nos dan el servicio de CRM y de chat, por cuenta nuestra y únicamente para las finalidades de este aviso, además de los casos previstos por la ley o cuando lo requiera una autoridad competente.
+				No vendemos ni compartimos tus datos personales con terceros. Solo los tratan los proveedores de tecnología que nos dan el servicio de CRM y de chat, así como las herramientas de medición y publicidad descritas en la sección 7, por cuenta nuestra y únicamente para las finalidades de este aviso, además de los casos previstos por la ley o cuando lo requiera una autoridad competente.
 			</p>
 
 			<h2>6. Derechos ARCO y revocación del consentimiento</h2>
@@ -82,7 +82,18 @@ const LAST_UPDATED = '4 de noviembre de 2026';
 
 			<h2>7. Uso de cookies y tecnologías de rastreo</h2>
 			<p>
-				<mark>[Actualizar al integrar Google Tag Manager o el Pixel de Meta]</mark> Este sitio puede utilizar cookies y tecnologías similares para medir visitas y mejorar nuestras campañas. Puedes desactivarlas desde la configuración de tu navegador.
+				Este sitio utiliza cookies y tecnologías similares (como píxeles y etiquetas) por medio de <strong>Google Tag Manager</strong>, a través del cual operamos herramientas de medición y publicidad de terceros, como las de Google y Meta. Con ellas se obtiene información de tu navegación, como:
+			</p>
+			<ul>
+				<li>Páginas que visitas, tiempo de permanencia y acciones en el sitio (por ejemplo, si envías el formulario).</li>
+				<li>Tipo de dispositivo, navegador, sistema operativo, idioma y ubicación aproximada derivada de tu dirección IP.</li>
+				<li>El anuncio o la campaña por la que llegaste al sitio.</li>
+			</ul>
+			<p>
+				Usamos esta información para obtener estadísticas de visitas, medir los resultados de nuestras campañas y mostrar anuncios de SMR a personas interesadas en nuestros productos. No la usamos para identificarte por tu nombre.
+			</p>
+			<p>
+				Puedes bloquear o eliminar las cookies desde la configuración de tu navegador, y administrar los anuncios que ves desde la configuración de anuncios de tus cuentas de Google y Meta. Si las desactivas, el sitio y el formulario de cotización siguen funcionando.
 			</p>
 
 			<h2>8. Cambios a este aviso</h2>
