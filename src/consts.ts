@@ -1,5 +1,7 @@
 // Datos del negocio compartidos por todas las páginas
 export const BUSINESS_NAME = 'Super Materiales Regiomontanos';
+// Razón social (confirmada por el cliente 2026-12-09)
+export const LEGAL_NAME = 'Super Materiales Regiomontanos S.A. de C.V.';
 export const WHATSAPP_NUMBER = '528110816677';
 export const waLink = (text: string) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 export const DEFAULT_CTA = waLink('Hola, quiero cotizar materiales de construcción');

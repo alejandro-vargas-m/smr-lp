@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { ADDRESS, BUSINESS_NAME, EMAIL } from '../consts';
+import { ADDRESS, BUSINESS_NAME, EMAIL, LEGAL_NAME } from '../consts';
 
 // Borrador con estructura base de la LFPDPPP. Cambiar a false cuando el cliente valide el texto
 // (o lo sustituya por el suyo).
@@ -32,7 +32,7 @@ const LAST_UPDATED = '9 de diciembre de 2026';
 
 			<h2>1. Responsable de tus datos personales</h2>
 			<p>
-				<strong>Grupo Corporativo Chaires Gloria</strong>, con nombre comercial <strong>{BUSINESS_NAME}</strong> (en adelante, “SMR”), con domicilio en {ADDRESS}, es responsable del uso y protección de tus datos personales, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.
+				<strong>{LEGAL_NAME}</strong> (en adelante, “SMR”), con domicilio en {ADDRESS}, es responsable del uso y protección de tus datos personales, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.
 			</p>
 
 			<h2>2. Datos personales que recabamos</h2>
