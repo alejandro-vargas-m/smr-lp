@@ -15,6 +15,9 @@
 # Sin listado de carpetas (p. ej. /img/temp/)
 Options -Indexes
 
+# Tipo correcto para el manifest de los favicons (Apache no siempre lo trae)
+AddType application/manifest+json .webmanifest
+
 # --- Compresión ---------------------------------------------------------------
 <IfModule mod_deflate.c>
 	AddOutputFilterByType DEFLATE text/html text/css text/plain application/javascript application/json image/svg+xml
